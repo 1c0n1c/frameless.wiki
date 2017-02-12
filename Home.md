@@ -10,6 +10,8 @@ This page contains a solid framework for your html file. It is preset for the HT
 ### less/style.less
 Contains a comprehensive list of mixin variables in an easy to read manner. Edit your most used styles easily by replacing the variables on the top of the styles.less script and get the grunt work done faster!
 
+[Read the FrameLESS - less/style.less Documentation](https://github.com/1c0n1c/frameless/wiki/less-style.less)
+
 ### less/elements.less
 Contains the LESS Elements script. Write code once for multi-browser compatibility. LESS Elements will allow you to write CSS3 code once, and include all browser vendor prefixes.
 
