@@ -1,4 +1,4 @@
-# Welcome to the FraneLESS Wiki!
+#FrameLESS - Fast and Easy LESS Library
 
 You can find all of the documentation here. Learn how to use FrameLESS the right way, and cut development time down by up to 50%.
 
