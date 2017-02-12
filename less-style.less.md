@@ -32,11 +32,15 @@ The styles.less file contains most of the important structural/global LESS style
 
 I have also included some easy to use flexbox presets for quick layouts. Just pick one of the following flexbox preset classes.
 
+### Assigning a Flexbox Container
+
 The .flex-contain class will define a flexbox container.
 
     .flex-contain {
         display: flex;
     }
+
+### Assigning a Flexbox Child
 
 The .flex-*-col classes will define a flexbox child. Pick the child class that you need and add it to the class attribute of any html element or append it as a function to any less class.
 
